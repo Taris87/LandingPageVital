@@ -219,11 +219,19 @@
     }
     if (info.sections && info.sections.length) {
       if (info.sectionsTitle) body.append(el("h3", "info-sections-title", info.sectionsTitle));
+      // Without a sections title the section headings sit directly below the h2.
+      const level = info.sectionsTitle ? "h4" : "h3";
       const list = el("div", "info-sections");
       info.sections.forEach((s, i) => {
         const block = el("div", "info-section");
         block.style.setProperty("--i", i);
-        block.append(el("h4", "", s.heading), el("p", "", s.text));
+        block.append(el(level, "", s.heading));
+        if (s.text) block.append(el("p", "", s.text));
+        if (s.items && s.items.length) {
+          const items = el("ul", "info-list");
+          s.items.forEach((t) => items.append(el("li", "", t)));
+          block.append(items);
+        }
         list.append(block);
       });
       body.append(list);
