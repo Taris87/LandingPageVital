@@ -7,7 +7,7 @@ No build step or package installation is required.
 - `index.html` — page structure and content
 - `style.css` — layout, light and dark theme, hero entrance, pop-up styles
 - `head.js` — small script loaded first in `<head>`: applies a saved light/dark choice before the page is drawn and starts the hero entrance
-- `app.js` — mobile menu, sticky header, light/dark button, back-to-top button and the "Learn more" pop-up
+- `app.js` — mobile menu, sticky header, light/dark button, back-to-top button and the "Learn more" pop-up (the legal pages use it for the menu and the light/dark button only)
 - `motion.js` — scroll reveals, the moving golden band and the hero collage depth
 - `service-info.js` — content of the "Learn more" pop-ups (see below)
 - `fonts/` — self-hosted web fonts (DM Sans, Fraunces Italic, Barlow Condensed ExtraBold) with their SIL Open Font License files
@@ -37,7 +37,7 @@ taping: {
 - Empty `sections`, `sectionsTitle` or `source` are simply not shown.
 - The key (`taping`, `training`, `massage`) matches `data-info="…"` on the "Learn more" button in `index.html`. A new service needs a new key and a button with the same value.
 - Use US spelling and plain text (no HTML).
-- After any change to `style.css`, `head.js`, `app.js`, `motion.js` or `service-info.js`, raise the `?v=` number in `index.html` so browsers load the new version.
+- After any change to `style.css`, `head.js`, `app.js`, `motion.js` or `service-info.js`, raise the `?v=` number in `index.html` (and in `legal.html` and `privacy.html` for `style.css`, `head.js` and `app.js`) so browsers load the new version.
 
 ## Light and dark mode
 On the first visit the page follows the device setting. The sun/moon button in the navigation (inside the menu on small screens) switches the mode; the choice is stored in the browser (`localStorage`, no cookie) and used on later visits. Colors are defined in `style.css`: light values in `:root`, dark values once as `--d-*` variables, switched on by the device setting or by the dark choice.
@@ -48,7 +48,7 @@ This project is deployed with GitHub Pages on every push to `main`; the whole re
 The page has a strict Content Security Policy (`index.html`, `<meta http-equiv="Content-Security-Policy">`): only files from the site itself are loaded, so styles and scripts must stay in their own files (no inline `<style>`, `<script>` or `style="…"`).
 
 ## Before going live
-See `PLACEHOLDERS.md` for missing content (legal notice, privacy policy, domain).
+See `PLACEHOLDERS.md` for missing content (domain) and for the legal notice and privacy policy, which still need the business owner's approval.
 
 ## License
 The source code is available under the MIT License (`LICENSE`). The website content, logo, images and business information belong to Vital Movement Center, LLC and are not covered by that license; see `NOTICE.md`. The fonts in `fonts/` are licensed under the SIL Open Font License.

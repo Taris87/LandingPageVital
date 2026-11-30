@@ -317,6 +317,19 @@ footer { padding-block: clamp(3rem, 6vw, 5rem) 2rem; }
 .f-bot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: .88rem; color: var(--soft); }
 .f-bot nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .f-note { font-size: .82rem; color: var(--soft); margin-top: 1rem; max-width: 70ch; }
+.f-bot nav a[aria-current="page"] { color: var(--text); text-decoration: none; }
+
+/* ---------- Legal pages (legal.html, privacy.html): plain reading text on the rail grid ---------- */
+.doc-body { max-width: 65ch; }
+.doc-title { font-size: clamp(2.6rem, 6vw, 5.2rem); }
+.doc-meta { color: var(--soft); margin-top: 1.25rem; }
+.doc-body h2 {
+  font-weight: 400; font-size: clamp(1.35rem, 2.2vw, 1.7rem); letter-spacing: -.02em; line-height: 1.2;
+  margin-top: clamp(2.25rem, 4vw, 3rem); padding-top: 1.25rem; border-top: 1px solid var(--line);
+}
+.doc-body p, .doc-body address { color: var(--soft); margin-top: .75rem; font-style: normal; }
+.doc-body a { color: var(--text); text-underline-offset: .2em; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.doc-body a:hover { color: var(--accent); }
 
 /* ---------- Reveal states ----------
    Elements carry data-reveal / data-reveal-group. Start states only apply once a script
