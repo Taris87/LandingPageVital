@@ -5,8 +5,6 @@ each item needs real information from the business owner.
 
 | Item | Where | Current state |
 |---|---|---|
-| Legal notice (Impressum) | Footer link in `index.html` | Link points to `#`, page and text missing; no option chosen yet |
-| Privacy policy (Datenschutz) | Footer link in `index.html` | Link points to `#`; the business owner will provide the text |
 | Domain, `og:url`, `og:image` | `<head>` of `index.html`, `url`/`logo` in the JSON-LD | Left out until the final domain is registered. Preferred: vital-movement-center.com or vmc.com (not registered yet) |
 | Canonical link | `<link rel="canonical">` in `index.html` | Missing, needs the final domain |
 | `robots.txt` | Repository root | Missing; its sitemap line needs the final domain |
@@ -17,6 +15,8 @@ each item needs real information from the business owner.
 
 | Item | Resolution |
 |---|---|
+| Legal notice | `legal.html`, linked in the footer. Draft text; approval by Kevin Cleveland pending |
+| Privacy policy | `privacy.html`, linked in the footer. Draft text; approval by Kevin Cleveland pending |
 | Opening hours | "By appointment only" (contact block in `index.html`) |
 | Street address | Intentionally not shown; the business does not want a public address. Service area plus "Home service available" instead |
 | Pop-up details for Personal Medical Training | `training` entry in `service-info.js` |
