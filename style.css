@@ -423,6 +423,7 @@ html:has(.info-dialog[open]) { overflow: hidden; }
 .info-points li { border: 1px solid var(--dlg-line); border-radius: 99px; padding: .35rem .9rem; font-size: .9rem; }
 .info-sections-title { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--dlg-accent-text); margin: 2rem 0 .25rem; font-weight: 600; }
 .info-section { border-top: 1px solid var(--dlg-line); padding: 1.1rem 0; }
+.info-points + .info-sections { margin-top: 1.75rem; }
 .info-section :is(h3, h4) { margin: 0 0 .35rem; font-family: var(--dlg-display); font-weight: var(--dlg-display-weight); font-size: 1.3rem; }
 .info-section p { color: var(--dlg-muted); max-width: 62ch; }
 .info-list { margin-top: .6rem; color: var(--dlg-muted); }
