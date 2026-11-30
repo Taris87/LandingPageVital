@@ -286,6 +286,7 @@ html { scroll-padding-top: 5.5rem; }
 .statement em { font-family: var(--serif); font-style: italic; font-weight: 350; color: var(--accent); letter-spacing: -.02em; }
 .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); margin-top: clamp(2rem, 4vw, 3.5rem); }
 .two p { color: var(--soft); }
+.two p + p { margin-top: 1em; }
 .chips { display: flex; flex-wrap: wrap; gap: .6rem; align-content: start; }
 .chips li { border: 1px solid var(--text); border-radius: 99px; padding: .55rem 1.1rem; font-size: 1rem; }
 
@@ -422,8 +423,17 @@ html:has(.info-dialog[open]) { overflow: hidden; }
 .info-points li { border: 1px solid var(--dlg-line); border-radius: 99px; padding: .35rem .9rem; font-size: .9rem; }
 .info-sections-title { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--dlg-accent-text); margin: 2rem 0 .25rem; font-weight: 600; }
 .info-section { border-top: 1px solid var(--dlg-line); padding: 1.1rem 0; }
-.info-section h4 { margin: 0 0 .35rem; font-family: var(--dlg-display); font-weight: var(--dlg-display-weight); font-size: 1.3rem; }
+.info-points + .info-sections { margin-top: 1.75rem; }
+.info-section :is(h3, h4) { margin: 0 0 .35rem; font-family: var(--dlg-display); font-weight: var(--dlg-display-weight); font-size: 1.3rem; }
 .info-section p { color: var(--dlg-muted); max-width: 62ch; }
+.info-list { margin-top: .6rem; color: var(--dlg-muted); }
+.info-section p + .info-list { margin-top: .9rem; }
+.info-list li { position: relative; padding-left: 1.1rem; break-inside: avoid; }
+.info-list li + li { margin-top: .35rem; }
+.info-list li::before { content: ""; position: absolute; left: 0; top: .68em; width: 5px; height: 5px; border-radius: 50%; background: var(--dlg-accent); }
+@media (min-width: 640px) {
+  .info-list:has(li:nth-child(8)) { columns: 2; column-gap: 2rem; }
+}
 .info-source { margin-top: 1.25rem; font-size: .85rem; color: var(--dlg-muted); font-style: italic; }
 .info-note { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--dlg-line); font-size: .85rem; color: var(--dlg-muted); }
 

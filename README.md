@@ -33,7 +33,7 @@ taping: {
 }
 ```
 
-- To add information, add blocks to `sections` (and set `sectionsTitle` if it is empty).
+- To add information, add blocks to `sections` (and set `sectionsTitle` if it is empty). A block has a `heading` plus `text` and/or `items` (a list, e.g. `items: ["First", "Second"]`); long lists are shown in two columns on wider screens.
 - Empty `sections`, `sectionsTitle` or `source` are simply not shown.
 - The key (`taping`, `training`, `massage`) matches `data-info="…"` on the "Learn more" button in `index.html`. A new service needs a new key and a button with the same value.
 - Use US spelling and plain text (no HTML).
@@ -48,7 +48,7 @@ This project is deployed with GitHub Pages on every push to `main`; the whole re
 The page has a strict Content Security Policy (`index.html`, `<meta http-equiv="Content-Security-Policy">`): only files from the site itself are loaded, so styles and scripts must stay in their own files (no inline `<style>`, `<script>` or `style="…"`).
 
 ## Before going live
-See `PLACEHOLDERS.md` for missing content (legal notice, privacy policy, opening hours, domain).
+See `PLACEHOLDERS.md` for missing content (legal notice, privacy policy, domain).
 
 ## License
 The source code is available under the MIT License (`LICENSE`). The website content, logo, images and business information belong to Vital Movement Center, LLC and are not covered by that license; see `NOTICE.md`. The fonts in `fonts/` are licensed under the SIL Open Font License.
