@@ -4,8 +4,9 @@
   - Sticky header: background once scrolled, slides away while scrolling down, comes back
     on the way up. Never hidden while the menu is open or the keyboard focus is inside.
   - Theme button: light/dark choice, saved in localStorage (head.js applies it on load).
-  - Back to top: round button once the services section has been passed.
-  - "Learn more" pop-up: native <dialog>, content from service-info.js.
+  - Back to top: round button once the services section has been passed (home page only).
+  - "Learn more" pop-up: native <dialog>, content from service-info.js (home page only).
+  Also used on the legal pages, which have only the header, theme button and footer.
 */
 (function () {
   "use strict";
@@ -170,6 +171,8 @@
   }
 
   /* ---------- "Learn more" pop-up ---------- */
+  // Only pages with "Learn more" buttons get the dialog (not the legal pages).
+  if (!document.querySelector("[data-info]")) return;
   const data = window.SERVICE_INFO || {};
   const note = window.SERVICE_INFO_NOTE || "";
 
