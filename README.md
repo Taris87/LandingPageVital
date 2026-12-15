@@ -3,6 +3,8 @@
 Responsive static landing page for Vital Movement Center, built with plain HTML, CSS and JavaScript.
 No build step or package installation is required.
 
+**Live site:** [taris87.github.io/LandingPageVital](https://taris87.github.io/LandingPageVital/)
+
 ## Files
 - `index.html` — page structure and content
 - `style.css` — layout, light and dark theme, hero entrance, pop-up styles
